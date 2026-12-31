@@ -62,40 +62,52 @@ git clone https://github.com/zakizaki1147/Lopek_SE-49-03_MergeSort-ECommerce.git
 
 ## Screenshot Aplikasi
 
-#### Halaman Awal
+#### Sample Dataset yang Akan Diunggah
 
-![Gambar1](screenshots/halamanAwal.png)
+![Gambar1](screenshots/datasetBefore.jpeg)
+
+Dataset yang digunakan diperoleh dari Kaggle dengan judul Amazon Product. Setelah melalui proses data cleaning, dataset terdiri atas empat kolom, yaitu asin, title, stars, dan price. Data pada dataset ini masih dalam urutan acak dan belum diurutkan berdasarkan kolom tertentu.
+
+#### Halaman Unggah Dataset dan Konfigurasi Pengurutan
+
+![Gambar2](screenshots/halamanAwal.png)
+
+Halaman ini digunakan untuk mengunggah dataset produk dalam format .xlsx atau .csv yang akan diurutkan. Pengguna dapat memilih atribut pengurutan berdasarkan harga (price) atau rating (stars) serta menentukan arah pengurutan secara ascending (terkecil ke terbesar) atau descending (terbesar ke terkecil) sebelum memulai proses pengolahan dataset.
 
 #### Halaman Ringkasan Waktu Eksekusi dan Grafik (Hasil Bagian 1)
 
-![Gambar2](screenshots/hasilBagian1.jpeg)
+![Gambar3](screenshots/hasilBagian1.jpeg)
 Setelah proses sorting dilakukan oleh sistem, halaman ini menampilkan ringkasan waktu eksekusi masing-masing algoritma, baik menggunakan metode iteratif maupun rekursif. Waktu eksekusi disajikan dalam satuan detik dan dilengkapi dengan grafik perbandingan untuk memudahkan pengguna dalam melihat perbedaan performa setiap algoritma.
 
 #### Halaman Benchmark pada Setiap Ukuran Input (Hasil Bagian 2)
 
-![Gambar3](screenshots/hasilBagian2.jpeg)
+![Gambar4](screenshots/hasilBagian2.jpeg)
 
 Halaman ini menampilkan hasil pengujian (benchmark) berbagai ukuran input (n). Informasi yang disajikan meliputi ukuran input, metode persiapan data, waktu eksekusi algoritma secara rekursif dan iteratif dalam satuan detik.
 
 #### Halaman Preview Hasil Pengurutan (Hasil Bagian 3)
 
-![Gambar4](screenshots/hasilBagian3.jpeg)
-![Gambar5](screenshots/hasilBagian4.jpeg)
+![Gambar5](screenshots/hasilBagian3.jpeg)
+![Gambar6](screenshots/hasilBagian4.jpeg)
 
 Halaman ini menampilkan preview dataset yang telah berhasil diurutkan menggunakan algoritma merge sort. Data yang ditampilkan merupakan hasil pengurutan dari dataset yang sebelumnya diunggah oleh pengguna, sehingga pengguna dapat melihat hasil pengurutan berdasarkan data input awal.
 Pada bagian bawah halaman preview terdapat fitur navigasi halaman yang memungkinkan pengguna untuk berpindah ke halaman berikutnya (next) atau halaman sebelumnya (previous). Selain itu, tersedia tombol untuk kembali ke halaman pertama maupun langsung menuju halaman terakhir dari hasil preview dataset.
 
-#### Dataset (Before)
-
-![Gambar6](screenshots/datasetBefore.jpeg)
-
-#### Dataset (After)
+#### Output Sample Dataset Setelah Proses Sorting
 
 ![Gambar7](screenshots/datasetAfter.jpeg)
+
+Sistem menyediakan hasil akhir berupa file dataset yang telah melalui proses pengurutan. File tersebut dapat diunduh oleh pengguna dan dibuka secara langsung untuk melihat keseluruhan data yang telah diurutkan sesuai dengan metode sorting yang digunakan.
 
 ## Grafik Perbandingan Running Time
 
 ![Gambar8](screenshots/grafikPerbandingan.jpeg)
+
+Grafik perbandingan running time merupakan visualisasi hasil pengujian waktu eksekusi algoritma Merge Sort setelah proses pengurutan dataset dilakukan. Pengujian menggunakan variasi ukuran input ($n$), dengan jumlah data terbesar mencapai $1.048.575$ baris.
+
+Grafik ini menunjukkan hubungan antara jumlah data dengan waktu eksekusi algoritma, baik menggunakan metode rekursif (garis biru) maupun iteratif (garis hijau). Berdasarkan hasil pengujian, kedua metode menunjukkan pola peningkatan waktu eksekusi yang relatif berdekatan seiring bertambahnya ukuran input, meskipun terdapat perbedaan waktu pada beberapa ukuran data.
+
+Kedua metode memiliki kelas kompleksitas waktu yang sama, yaitu $O(n\ ^2log\ n)$. Selain itu, algoritma Merge Sort memiliki kompleksitas waktu yang konsisten pada kondisi best case, average case, maupun worst case, yaitu $O(n \log n)$. Hal ini menunjukkan bahwa perubahan kondisi atau urutan data masukan tidak mengubah kelas kompleksitas waktu algoritma tersebut.
 
 ## Tabel/Rangkuman Kelas Kompleksitas Kedua Algoritma
 
